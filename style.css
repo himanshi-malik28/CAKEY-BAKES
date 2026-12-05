@@ -72,7 +72,7 @@ nav a:hover { color: var(--berry); }
 }
 .hero-photo {
   aspect-ratio: 1 / 1; border-radius: 50%;
-  background: var(--berry) url("images/hero.jpg") center / cover no-repeat;
+  background: var(--berry) url("hero.jpg") center / cover no-repeat;
   border: 10px solid var(--paper);
 }
 
