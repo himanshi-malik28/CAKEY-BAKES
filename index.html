@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cakey Bakes | Cakes and biscuits in Hisar</title>
+<meta name="description" content="Cakey Bakes bakes cakes and biscuits in Hisar, Haryana. Order online from the website.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <a class="brand" href="#home">Cakey Bakes</a>
+  <button class="menu-btn" aria-label="Toggle menu" aria-expanded="false" aria-controls="nav">Menu</button>
+  <nav id="nav">
+    <a href="#home">Home</a>
+    <a href="#about">About</a>
+    <a href="#products">Products</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<main>
+  <!-- HOME -->
+  <section id="home" class="hero">
+    <div class="hero-text">
+      <h1>Fresh cakes and biscuits, baked in Hisar</h1>
+      <p>Choose your favourite from our menu and place your order right here on the website.</p>
+      <div class="actions">
+        <a class="btn" href="#products">See our menu</a>
+        <a class="btn btn-outline" href="#contact">Place an order</a>
+      </div>
+    </div>
+    <div class="hero-photo" role="img" aria-label="A cake from Cakey Bakes"></div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about" class="section tint">
+    <div class="wrap two-col">
+      <div>
+        <h2>About us</h2>
+        <p>Cakey Bakes is a bakery in Hisar, Haryana, run by Nidhi. She has been baking for 3 years. It started with her interest in baking, and today she bakes cakes and biscuits for customers in Hisar.</p>
+      </div>
+      <ul class="facts">
+        <li><strong>Open</strong> 9 AM to 10 PM</li>
+        <li><strong>Find us</strong> Hisar, Haryana</li>
+        <li><strong>Order</strong> Through the form on this page</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- PRODUCTS -->
+  <section id="products" class="section">
+    <div class="wrap">
+      <h2>Our menu</h2>
+      <p class="lead">Pick what you like, then send your order using the form below.</p>
+      <div class="filters" role="group" aria-label="Filter products">
+        <button class="chip active" data-filter="all">All</button>
+        <button class="chip" data-filter="cakes">Cakes</button>
+        <button class="chip" data-filter="biscuits">Biscuits</button>
+      </div>
+      <div class="grid">
+        <article class="card" data-cat="cakes">
+          <div class="photo" style="--img:url('images/product1.jpg')"></div>
+          <h3>Choco lava cake</h3>
+          <p>Warm chocolate cake with a soft, melting centre.</p>
+          <span class="price">₹550</span>
+        </article>
+        <article class="card" data-cat="cakes">
+          <div class="photo" style="--img:url('images/product2.jpg')"></div>
+          <h3>Triple layer mousse cake</h3>
+          <p>Three layers of smooth, creamy mousse.</p>
+          <span class="price">₹750</span>
+        </article>
+        <article class="card" data-cat="cakes">
+          <div class="photo" style="--img:url('images/product3.jpg')"></div>
+          <h3>Red velvet cake</h3>
+          <p>Soft red velvet sponge with cream cheese frosting.</p>
+          <span class="price">₹600</span>
+        </article>
+        <article class="card" data-cat="cakes">
+          <div class="photo" style="--img:url('images/product4.jpg')"></div>
+          <h3>Marble cake</h3>
+          <p>Vanilla and chocolate swirled together.</p>
+          <span class="price">₹550 for half pound</span>
+        </article>
+        <article class="card" data-cat="cakes">
+          <div class="photo" style="--img:url('images/product5.jpg')"></div>
+          <h3>Black forest cake</h3>
+          <p>Chocolate sponge, whipped cream and cherries.</p>
+          <span class="price">₹500</span>
+        </article>
+        <article class="card" data-cat="cakes">
+          <div class="photo" style="--img:url('images/product6.jpg')"></div>
+          <h3>Pineapple cake</h3>
+          <p>Light sponge with fresh cream and pineapple.</p>
+          <span class="price">₹450</span>
+        </article>
+        <article class="card" data-cat="cakes">
+          <div class="photo" style="--img:url('images/product7.jpg')"></div>
+          <h3>Chocolate cupcakes (box of 6)</h3>
+          <p>Small, soft chocolate cupcakes.</p>
+          <span class="price">₹300</span>
+        </article>
+        <article class="card" data-cat="biscuits">
+          <div class="photo" style="--img:url('images/product8.jpg')"></div>
+          <h3>Butter cookies</h3>
+          <p>Crisp, buttery cookies.</p>
+          <span class="price">₹150 per 250 g</span>
+        </article>
+        <article class="card" data-cat="biscuits">
+          <div class="photo" style="--img:url('images/product9.jpg')"></div>
+          <h3>Atta biscuits</h3>
+          <p>Whole wheat biscuits, perfect with tea.</p>
+          <span class="price">₹120 per 250 g</span>
+        </article>
+        <article class="card" data-cat="biscuits">
+          <div class="photo" style="--img:url('images/product10.jpg')"></div>
+          <h3>Nankhatai</h3>
+          <p>Traditional Indian shortbread biscuits.</p>
+          <span class="price">₹140 per 250 g</span>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" class="section tint">
+    <div class="wrap two-col">
+      <div>
+        <h2>Place an order</h2>
+        <p>Fill in the form and your order goes straight to Nidhi. She will contact you to confirm it.</p>
+        <ul class="facts">
+          <li><strong>Hours</strong> 9 AM to 10 PM</li>
+          <li><strong>Location</strong> Hisar, Haryana</li>
+        </ul>
+      </div>
+      <form id="order-form" novalidate>
+        <label for="name">Your name</label>
+        <input id="name" name="name" type="text" autocomplete="name" required>
+        <label for="phone">Your phone number</label>
+        <input id="phone" name="phone" type="tel" autocomplete="tel" required>
+        <label for="item">What would you like?</label>
+        <select id="item" name="item" required>
+          <option value="">Choose an item</option>
+          <option>Choco lava cake</option>
+          <option>Triple layer mousse cake</option>
+          <option>Red velvet cake</option>
+          <option>Marble cake</option>
+          <option>Black forest cake</option>
+          <option>Pineapple cake</option>
+          <option>Chocolate cupcakes (box of 6)</option>
+          <option>Butter cookies (250 g)</option>
+          <option>Atta biscuits (250 g)</option>
+          <option>Nankhatai (250 g)</option>
+        </select>
+        <label for="quantity">Quantity</label>
+        <input id="quantity" name="quantity" type="number" min="1" value="1" required>
+        <label for="date">Needed on</label>
+        <input id="date" name="date" type="date">
+        <label for="notes">Notes (size, message on cake, etc.)</label>
+        <textarea id="notes" name="notes" rows="3"></textarea>
+        <button class="btn" type="submit">Send my order</button>
+        <p id="form-msg" class="form-msg" role="alert"></p>
+      </form>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <p>&copy; 2026 Cakey Bakes, Hisar. Website by Himanshi Malik.</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
